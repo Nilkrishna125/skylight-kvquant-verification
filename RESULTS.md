@@ -37,17 +37,16 @@ reconstruction; 36 cases on every GPU job). CWE with 200 samples, BF16: QuaRot c
 
 | Comparison | n | Δ | 95% CI |
 |---|---|---|---|
-| **Skylight − Authors, 200/task** | 2,400 (12 tasks) | **+0.18** | [−0.10, +0.47] |
+| **Skylight − Authors, 200/task** | 2,600 | **+0.17** | [−0.09, +0.43] |
 | Kitty cost, Authors (vs Native), 200/task | 2,600 | −2.48 | [−3.17, −1.81] |
-| Kitty cost, Skylight (vs Native), 200/task | 2,400 (12 tasks) | −2.50 | [−3.22, −1.81] |
+| Kitty cost, Skylight (vs Native), 200/task | 2,600 | −2.31 | [−2.97, −1.66] |
 | Skylight − Authors, 20/task | 260 | +0.52 | [−0.15, +1.48] |
 | Question in one call − one token per call (Skylight) | 260 | −1.12 | [−2.62, +0.04] |
 
-Ours matches the authors on every task to within 1.5 points; 82% of answers are
+Ours matches the authors on every task to within 1.5 points; 83% of answers are
 byte-identical. Kitty's loss is concentrated in CWE (about −7), QA (−4 to −8) and
 multi-key NIAH (up to −7). Both sides feed the question one token per call (the authors' cache
-requires it). Skylight's niah_single_3 at 200/task is pending a re-copy of one output
-file (its job completed with score 100.0, equal to the authors').
+requires it).
 
 ## 3. Sparse attention × KV quantization (20 per task)
 
