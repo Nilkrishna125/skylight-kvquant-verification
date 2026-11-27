@@ -1,0 +1,12 @@
+__pycache__/
+.pytest_cache/
+.venv/
+protocols/
+results/
+logs/
+*.out
+*.err
+# The authors' QuaRot checkout; scripts/bootstrap_upstream.sh recreates it (dir or symlink).
+/upstream
+# The authors' Kitty checkout; scripts/bootstrap_kitty.sh recreates it (dir or symlink).
+/upstream-kitty
